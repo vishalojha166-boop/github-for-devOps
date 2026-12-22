@@ -23,4 +23,4 @@ jobs:
         uses: docker/build-push-action@v7
         with:
           push: true
-          tags: ${{ vars.DOCKER_USERNAME }}/LondheShubham153/django-notes-app:latest
+          tags: ${{ vars.DOCKER_USERNAME }}/django-notes-app:latest
